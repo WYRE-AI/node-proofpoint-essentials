@@ -14,6 +14,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Bump vite to 7.3.8 (via vitest ^3.2.4) to fix CVE-2026-140097 / GHSA-p4f5-76q4-ffq7 in the dev server (WYREAI-2194).
+
 ### Added
 
 - Organization and user sender-list API (`client.senderLists`): GET/PATCH/POST/DELETE on `/orgs/{domain}/sender-lists` and `/orgs/{domain}/users/{user}/sender-lists` with `{ allow_list?, block_list? }` bodies.
